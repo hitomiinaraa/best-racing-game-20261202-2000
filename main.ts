@@ -1,3 +1,4 @@
+// A steady hand through a bend often matters more than hurry.
 // Entry builder for the Kidney Grand Prix racing game.
 //
 // When the platform runs this file it expects two things in the output
